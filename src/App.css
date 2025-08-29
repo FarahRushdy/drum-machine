@@ -40,3 +40,30 @@
 .read-the-docs {
   color: #888;
 }
+
+.drum-pad-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.drum-pad-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.drum-pad {
+  padding: 1rem;
+  margin: 0.25rem;
+  background-color: #1a1a1a;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.25s;
+}
+
+.drum-pad:hover {
+  background-color: #3a3a3a;
+}
